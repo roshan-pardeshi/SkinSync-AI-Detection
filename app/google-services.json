@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "669519500630",
+    "project_id": "skinsync-ai-c89b0",
+    "storage_bucket": "skinsync-ai-c89b0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:669519500630:android:59f5cd69b31a2f6674f2f7",
+        "android_client_info": {
+          "package_name": "com.skinsync.ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBs2FoJ-AW1dIbsDKCluC7cAw_PWznMopY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

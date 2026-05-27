@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="29" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@android:drawable/sym_def_app_icon"
+        android:label="@string/app_name"
+        android:roundIcon="@android:drawable/sym_def_app_icon"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SkinSyncAI">
+
+        <!-- Activities -->
+        <activity
+            android:name=".activities.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.SkinSyncAI.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".activities.LoginActivity" />
+        <activity android:name=".activities.RegisterActivity" />
+        <activity android:name=".activities.DashboardActivity" />
+        <activity android:name=".activities.AdminActivity" />
+        <activity android:name=".activities.SkinAnalysisActivity" />
+        <activity android:name=".activities.SkinProfileActivity" />
+        <activity android:name=".activities.ProgressActivity" />
+        <activity android:name=".activities.ComparisonActivity" />
+        <activity android:name=".activities.AITipsActivity" />
+        <activity android:name=".activities.WaterReminderActivity" />
+        <activity android:name=".activities.HomeRemediesActivity" />
+        <activity android:name=".activities.DailyRoutineActivity" />
+
+        <!-- Notification Receiver -->
+        <receiver android:name=".notifications.ReminderReceiver" />
+
+    </application>
+
+</manifest>

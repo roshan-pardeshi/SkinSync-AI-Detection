@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primaryDark">#0A192F</color>
+    <color name="primaryLight">#112240</color>
+    <color name="accentPurple">#BB86FC</color>
+    <color name="accentCyan">#03DAC5</color>
+    <color name="textColorPrimary">#E6F1FF</color>
+    <color name="textColorSecondary">#8892B0</color>
+    <color name="cardBackground">#112240</color>
+    <color name="buttonColor">#BB86FC</color>
+    <color name="errorRed">#CF6679</color>
+    <color name="successGreen">#4CAF50</color>
+</resources>
+

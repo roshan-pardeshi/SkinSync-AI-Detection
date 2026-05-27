@@ -1,0 +1,70 @@
+[
+    {
+        "merged": "com.skinsync.ai.app-merged_res-38:/layout_activity_skin_profile.xml.flat",
+        "source": "com.skinsync.ai.app-main-40:/layout/activity_skin_profile.xml"
+    },
+    {
+        "merged": "com.skinsync.ai.app-merged_res-38:/layout_activity_comparison.xml.flat",
+        "source": "com.skinsync.ai.app-main-40:/layout/activity_comparison.xml"
+    },
+    {
+        "merged": "com.skinsync.ai.app-merged_res-38:/layout_activity_splash.xml.flat",
+        "source": "com.skinsync.ai.app-main-40:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.skinsync.ai.app-merged_res-38:/drawable_bg_card.xml.flat",
+        "source": "com.skinsync.ai.app-main-40:/drawable/bg_card.xml"
+    },
+    {
+        "merged": "com.skinsync.ai.app-merged_res-38:/layout_activity_water_reminder.xml.flat",
+        "source": "com.skinsync.ai.app-main-40:/layout/activity_water_reminder.xml"
+    },
+    {
+        "merged": "com.skinsync.ai.app-merged_res-38:/layout_activity_info_display.xml.flat",
+        "source": "com.skinsync.ai.app-main-40:/layout/activity_info_display.xml"
+    },
+    {
+        "merged": "com.skinsync.ai.app-merged_res-38:/drawable_bg_button.xml.flat",
+        "source": "com.skinsync.ai.app-main-40:/drawable/bg_button.xml"
+    },
+    {
+        "merged": "com.skinsync.ai.app-merged_res-38:/layout_activity_skin_analysis.xml.flat",
+        "source": "com.skinsync.ai.app-main-40:/layout/activity_skin_analysis.xml"
+    },
+    {
+        "merged": "com.skinsync.ai.app-merged_res-38:/layout_activity_register.xml.flat",
+        "source": "com.skinsync.ai.app-main-40:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.skinsync.ai.app-merged_res-38:/layout_activity_home_remedies.xml.flat",
+        "source": "com.skinsync.ai.app-main-40:/layout/activity_home_remedies.xml"
+    },
+    {
+        "merged": "com.skinsync.ai.app-merged_res-38:/layout_activity_progress.xml.flat",
+        "source": "com.skinsync.ai.app-main-40:/layout/activity_progress.xml"
+    },
+    {
+        "merged": "com.skinsync.ai.app-merged_res-38:/drawable_bg_gradient.xml.flat",
+        "source": "com.skinsync.ai.app-main-40:/drawable/bg_gradient.xml"
+    },
+    {
+        "merged": "com.skinsync.ai.app-merged_res-38:/layout_activity_daily_routine.xml.flat",
+        "source": "com.skinsync.ai.app-main-40:/layout/activity_daily_routine.xml"
+    },
+    {
+        "merged": "com.skinsync.ai.app-merged_res-38:/layout_activity_admin.xml.flat",
+        "source": "com.skinsync.ai.app-main-40:/layout/activity_admin.xml"
+    },
+    {
+        "merged": "com.skinsync.ai.app-merged_res-38:/layout_activity_dashboard.xml.flat",
+        "source": "com.skinsync.ai.app-main-40:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "com.skinsync.ai.app-merged_res-38:/layout_activity_login.xml.flat",
+        "source": "com.skinsync.ai.app-main-40:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.skinsync.ai.app-merged_res-38:/layout_activity_ai_tips.xml.flat",
+        "source": "com.skinsync.ai.app-main-40:/layout/activity_ai_tips.xml"
+    }
+]

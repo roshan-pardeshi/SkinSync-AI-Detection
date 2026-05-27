@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accentCyan">#03DAC5</color>
+    <color name="accentPurple">#BB86FC</color>
+    <color name="black">#FF000000</color>
+    <color name="buttonColor">#BB86FC</color>
+    <color name="cardBackground">#112240</color>
+    <color name="errorRed">#CF6679</color>
+    <color name="primaryDark">#0A192F</color>
+    <color name="primaryLight">#112240</color>
+    <color name="successGreen">#4CAF50</color>
+    <color name="textColorPrimary">#E6F1FF</color>
+    <color name="textColorSecondary">#8892B0</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="admin_dashboard">Admin Dashboard</string>
+    <string name="ai_tips">AI Tips</string>
+    <string name="analyze_skin">Analyze Skin</string>
+    <string name="app_name">SkinSync AI</string>
+    <string name="before_after">Before/After</string>
+    <string name="email">Email</string>
+    <string name="gcm_defaultSenderId" translatable="false">669519500630</string>
+    <string name="google_api_key" translatable="false">AIzaSyBs2FoJ-AW1dIbsDKCluC7cAw_PWznMopY</string>
+    <string name="google_app_id" translatable="false">1:669519500630:android:59f5cd69b31a2f6674f2f7</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyBs2FoJ-AW1dIbsDKCluC7cAw_PWznMopY</string>
+    <string name="google_storage_bucket" translatable="false">skinsync-ai-c89b0.firebasestorage.app</string>
+    <string name="login">Login</string>
+    <string name="mobile">Mobile Number</string>
+    <string name="name">Full Name</string>
+    <string name="password">Password</string>
+    <string name="profile">Skin Profile</string>
+    <string name="progress">Progress Tracking</string>
+    <string name="project_id" translatable="false">skinsync-ai-c89b0</string>
+    <string name="register">Register</string>
+    <string name="user_dashboard">Dashboard</string>
+    <string name="water_reminder">Water Reminder</string>
+    <style name="Theme.SkinSyncAI" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/primaryDark</item>
+        <item name="colorPrimaryVariant">@color/primaryLight</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/accentPurple</item>
+        <item name="colorSecondaryVariant">@color/accentCyan</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+    </style>
+    <style name="Theme.SkinSyncAI.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+</resources>

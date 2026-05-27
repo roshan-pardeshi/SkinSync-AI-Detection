@@ -1,0 +1,18 @@
+﻿<resources>
+    <string name="app_name">SkinSync AI</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="name">Full Name</string>
+    <string name="mobile">Mobile Number</string>
+    <string name="analyze_skin">Analyze Skin</string>
+    <string name="admin_dashboard">Admin Dashboard</string>
+    <string name="user_dashboard">Dashboard</string>
+    <string name="water_reminder">Water Reminder</string>
+    <string name="ai_tips">AI Tips</string>
+    <string name="before_after">Before/After</string>
+    <string name="progress">Progress Tracking</string>
+    <string name="profile">Skin Profile</string>
+</resources>
+
