@@ -1,4 +1,4 @@
-<!-- # SkinSync AI
+ # SkinSync AI
 
 SkinSync AI is a premium, AI-powered Android skincare application. It features a modern Dark UI with Material Design, Firebase for backend services, and a TensorFlow Lite model for on-device skin condition detection.
 
@@ -33,4 +33,4 @@ SkinSync AI is a premium, AI-powered Android skincare application. It features a
 - **AI Skin Analysis**: Detect skin conditions using camera/gallery with TFLite.
 - **Progress Tracking & Score**: Track user improvement and generate a skin health score.
 - **Before/After Comparison**: Visually compare treatment progress.
-- **Water Reminder**: Local notifications for hydration. -->
+- **Water Reminder**: Local notifications for hydration. 
